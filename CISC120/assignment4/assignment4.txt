@@ -1,0 +1,8 @@
+1.2.1:
+	The sequence of statements "int t = a; b = t; a = b;" creates three values, all of which are equal to each other, at least at the start of the program. 
+
+1.2.12:
+	An error will occur, as the program does not know which library the sqrt method is part of, and there for cannot run the method.
+
+1.1.16:
+	 The student did not use parenthesis, so the program carried out PEMDAS and did the multiplication and division in order from left to right. To get an expected result, correct the code to double force = (G*mass1*mass2)/(r*r).

@@ -1,0 +1,14 @@
+2. a.) If you omit public, the program does not know if the method is public or private and is unable to run.
+b.) If you omit static, the program does not know if the method is part of the class, and is unable to run.
+c.)If you omit void, the program does not know if the method is supposed to return a value for a variable, and is unable to run.
+d.) If you omit args, a compile-time error will appear saying that an identifier is expected, and the program will be unable to run.
+
+3. For public, static, void, and args, an error message saying "cannot resolve [misspelling]" will appear if the command is misspelled. For example, say you type "public satic void main (String[] arg)" and hit enter. An error message saying "cannot resolve satic" will appear.
+
+4. If you put the double quotes in a print statement on different lines, nothing will happen, it will still print on one line. We have not gotten to this in class yet, but that is why the command "\n" exists.
+
+5. a.) The program prints "Hi, java, how are you?"
+b.) The program prints "Hi, @!, how are you?" then prints an error that % in not recognized as an internal or external command.
+c.) The program prints "Hi, 1234, how are you?"
+d.) The program prints "Hi, Bob, how are you?"
+e.) The program prints "Hi, Alice, how are you?" Bob is not mentioned as the program only calls on the first argument and not the second argument.
